@@ -36,7 +36,7 @@ The marketplace works without an API key. The AI features show a "not configured
 
 ## Deploy on Render (one click)
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kollaprudvi79-ai/Taskpilot.ai/tree/efarm)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/prudhvi-netizen/Taskpilot.ai/tree/efarm)
 
 `render.yaml` is a Render Blueprint. It creates the web app and a Postgres database and connects them.
 
